@@ -22,7 +22,7 @@ Apps e jogos que rodam no navegador, escritos em [Blood](https://github.com/anom
 - [Trickle](https://felipebossolani.github.io/trickle/): edite uma linha entre um milhão e siga a mudança por uma query SQL incremental.
 - [Heisenbleed](https://felipebossolani.github.io/heisenbleed/): bugs de concorrência viram um grafo de ordens de execução.
 - [Drawn Blood](https://felipebossolani.github.io/drawn-blood/): sua foto desenhada a giz vermelho, traço a traço.
-- Jogos: [Sev0](https://felipebossolani.github.io/sev0/) · [Cold Blood](https://felipebossolani.github.io/cold-blood/) · [Lunar Remains](https://felipebossolani.github.io/lunar-remains/) · [Type Error](https://felipebossolani.github.io/type-error/) · [Thralls](https://felipebossolani.github.io/thralls/) · [Sístole](https://felipebossolani.github.io/sistole/) · [Coffinated](https://felipebossolani.github.io/coffinated/) · [Dripula](https://felipebossolani.github.io/dripula/) · [Nosferatown](https://felipebossolani.github.io/nosferatown/) · [Unlife](https://felipebossolani.github.io/unlife/)
+- Jogos: [Sev0](https://felipebossolani.github.io/sev0/) · [Cold Blood](https://felipebossolani.github.io/cold-blood/) · [Lunar Remains](https://felipebossolani.github.io/lunar-remains/) · [Type Error](https://felipebossolani.github.io/type-error/) · [Thralls](https://felipebossolani.github.io/thralls/) · [Sístole](https://felipebossolani.github.io/sistole/) · [Coffinated](https://felipebossolani.github.io/coffinated/) · [Dripula](https://felipebossolani.github.io/dripula/) · [Nosferatown](https://felipebossolani.github.io/nosferatown/) · [Outburn](https://felipebossolani.github.io/outburn/) · [Unlife](https://felipebossolani.github.io/unlife/)
 
 #### Newsletter
 
